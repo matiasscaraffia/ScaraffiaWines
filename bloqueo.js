@@ -6,7 +6,7 @@
   - Para sacar el bloqueo del todo: borrá la línea <script src="bloqueo.js"> de cada página.
 */
 (function () {
-  var LANZAMIENTO = new Date('2026-12-01T00:00:00-03:00').getTime();
+  var LANZAMIENTO = new Date('2026-12-08T00:00:00-03:00').getTime();
 
   var previa = false;
   try {
@@ -46,7 +46,7 @@
     caja.innerHTML =
       '<p class="sw-logo" aria-label="Scaraffia Wines">SW</p>' +
       '<p class="sw-pronto">Muy pronto</p>' +
-      '<p class="sw-fecha">1 de diciembre</p>' +
+      '<p class="sw-fecha">8 de diciembre</p>' +
       '<div class="sw-contador" aria-hidden="true">' +
         '<div class="sw-unidad"><span class="sw-num" data-u="d">00</span><span class="sw-etq">Días</span></div>' +
         '<div class="sw-unidad"><span class="sw-num" data-u="h">00</span><span class="sw-etq">Horas</span></div>' +
